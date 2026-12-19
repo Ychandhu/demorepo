@@ -880,7 +880,7 @@
     <section class="container">
         <div class="section-title">
             <h2>Trending Products</h2>
-            <p>Discover what's popular right now</p>
+            <p>Discover what's popular tommorrow</p>
         </div>
         
         <div class="products">
